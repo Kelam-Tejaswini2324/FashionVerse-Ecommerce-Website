@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FashionVerse | Shopping Cart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<a href="index.html">
+
+FashionVerse
+
+</a>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Search Fashion">
+
+</div>
+
+<div class="nav-icons">
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+<a href="#">
+
+<i class="fa-regular fa-heart"></i>
+
+<span>Wishlist</span>
+
+</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span>Cart</span>
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- CART HERO -->
+
+<section class="shop-hero">
+
+<h1>
+
+Shopping Cart
+
+</h1>
+
+<p>
+
+Review your selected items before checkout.
+
+</p>
+
+</section>
+
+<section class="cart-page">
+
+<div class="cart-items">
+
+<!-- CART ITEM -->
+
+<div class="cart-card">
+
+<img src="images/products/product1.jpg">
+
+<div class="cart-info">
+
+<p class="brand">
+
+Nike
+
+</p>
+
+<h2>
+
+Premium Cotton Shirt
+
+</h2>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p class="cart-price">
+
+₹999
+
+</p>
+
+<div class="cart-quantity">
+
+<button>-</button>
+
+<input type="number" value="1">
+
+<button>+</button>
+
+</div>
+
+<button class="remove-btn">
+
+<i class="fa-solid fa-trash"></i>
+
+Remove
+
+</button>
+
+</div>
+
+</div>
+
+<!-- CART ITEM -->
+
+<div class="cart-card">
+
+<img src="images/products/product6.jpg">
+
+<div class="cart-info">
+
+<p class="brand">
+
+Levi's
+
+</p>
+
+<h2>
+
+Denim Jeans
+
+</h2>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p class="cart-price">
+
+₹1699
+
+</p>
+
+<div class="cart-quantity">
+
+<button>-</button>
+
+<input type="number" value="1">
+
+<button>+</button>
+
+</div>
+
+<button class="remove-btn">
+
+<i class="fa-solid fa-trash"></i>
+
+Remove
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ORDER SUMMARY -->
+
+<div class="order-summary">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<div class="summary-row">
+
+<span>
+
+Subtotal
+
+</span>
+
+<span>
+
+₹2698
+
+</span>
+
+</div>
+
+<div class="summary-row">
+
+<span>
+
+Shipping
+
+</span>
+
+<span>
+
+FREE
+
+</span>
+
+</div>
+
+<div class="summary-row">
+
+<span>
+
+Discount
+
+</span>
+
+<span>
+
+-₹200
+
+</span>
+
+</div>
+
+<hr>
+
+<div class="summary-row total">
+
+<span>
+
+Total
+
+</span>
+
+<span>
+
+₹2498
+
+</span>
+
+</div>
+
+<input
+
+type="text"
+
+placeholder="Coupon Code">
+
+<button class="coupon-btn">
+
+Apply Coupon
+
+</button>
+
+<a href="checkout.html">
+
+<button class="checkout-btn">
+
+Proceed To Checkout
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+<!-- ================= RECOMMENDED PRODUCTS ================= -->
+
+<section class="related-products">
+
+<div class="section-title">
+
+<h2>
+
+You May Also Like
+
+</h2>
+
+<p>
+
+Complete your style with these trending picks.
+
+</p>
+
+</div>
+
+<div class="product-grid">
+
+<!-- PRODUCT 1 -->
+
+<div class="product-card">
+
+<img src="images/sneakers.jpg" alt="Running Shoes">
+
+<div class="product-info">
+
+<p class="brand">Adidas</p>
+
+<h3>Running Shoes</h3>
+
+<div class="rating">★★★★★</div>
+
+<div class="price-box">
+
+<span class="new-price">₹1999</span>
+
+<span class="old-price">₹2999</span>
+
+</div>
+
+<button class="add-cart-btn" data-id="3">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCT 2 -->
+
+<div class="product-card">
+
+<img src="images/phoodie.jpg" alt="Classic Hoodie">
+
+<div class="product-info">
+
+<p class="brand">Puma</p>
+
+<h3>Classic Hoodie</h3>
+
+<div class="rating">★★★★★</div>
+
+<div class="price-box">
+
+<span class="new-price">₹1299</span>
+
+<span class="old-price">₹1999</span>
+
+</div>
+
+<button class="add-cart-btn" data-id="5">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCT 3 -->
+
+<div class="product-card">
+
+<img src="images/titan.jpg" alt="Luxury Watch">
+
+<div class="product-info">
+
+<p class="brand">Titan</p>
+
+<h3>Luxury Watch</h3>
+
+<div class="rating">★★★★★</div>
+
+<div class="price-box">
+
+<span class="new-price">₹2499</span>
+
+<span class="old-price">₹3499</span>
+
+</div>
+
+<button class="add-cart-btn" data-id="8">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+<div class="newsletter-content">
+
+<h2>
+
+Subscribe To FashionVerse
+
+</h2>
+
+<p>
+
+Receive exclusive discounts, offers and fashion updates.
+
+</p>
+
+<form class="newsletter-form">
+
+<input
+type="email"
+placeholder="Enter your email">
+
+<button>
+
+Subscribe
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-column">
+
+<h2>FashionVerse</h2>
+
+<p>
+
+Your one-stop destination for premium fashion shopping.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Customer Care</h3>
+
+<ul>
+
+<li><a href="#">Shipping</a></li>
+
+<li><a href="#">Returns</a></li>
+
+<li><a href="#">Privacy Policy</a></li>
+
+<li><a href="#">Terms</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Contact</h3>
+
+<p><i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana</p>
+
+<p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+
+<p><i class="fa-solid fa-envelope"></i> support@fashionverse.com</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="footer-bottom">
+
+<p>
+
+© 2026 FashionVerse. All Rights Reserved.
+
+</p>
+
+<div class="payment-icons">
+
+<i class="fa-brands fa-cc-visa"></i>
+
+<i class="fa-brands fa-cc-mastercard"></i>
+
+<i class="fa-brands fa-google-pay"></i>
+
+<i class="fa-brands fa-paypal"></i>
+
+</div>
+
+</div>
+
+</footer>
+
+<button id="backToTop">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

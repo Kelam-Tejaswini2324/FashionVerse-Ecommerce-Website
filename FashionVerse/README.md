@@ -1,0 +1,2 @@
+# FashionVerse
+Starter project structure.
